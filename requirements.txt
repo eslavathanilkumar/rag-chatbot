@@ -1,0 +1,5 @@
+streamlit
+numpy
+sentence-transformers
+groq
+python-dotenv
